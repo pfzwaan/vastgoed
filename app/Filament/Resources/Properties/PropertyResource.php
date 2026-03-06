@@ -191,7 +191,9 @@ class PropertyResource extends Resource
                                             ->label('Contract PDF')
                                             ->directory('rental-contracts')
                                             ->acceptedFileTypes(['application/pdf'])
-                                            ->maxSize(10240),
+                                            ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable(),
                                         Grid::make(2)
                                             ->components([
                                                 DatePicker::make('date_from')
@@ -220,7 +222,9 @@ class PropertyResource extends Resource
                                             ->label('Nota PDF')
                                             ->directory('rental-invoices')
                                             ->acceptedFileTypes(['application/pdf'])
-                                            ->maxSize(10240),
+                                            ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable(),
                                         Grid::make(2)
                                             ->components([
                                                 TextInput::make('rent_amount')
@@ -264,6 +268,8 @@ class PropertyResource extends Resource
                                             ->directory('documents/inspectierapport')
                                             ->acceptedFileTypes(['application/pdf'])
                                             ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable()
                                             ->dehydrated(false)
                                             ->afterStateHydrated(function ($component, $record) {
                                                 if ($record) {
@@ -280,6 +286,8 @@ class PropertyResource extends Resource
                                             ->directory('documents/vve')
                                             ->acceptedFileTypes(['application/pdf'])
                                             ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable()
                                             ->dehydrated(false)
                                             ->afterStateHydrated(function ($component, $record) {
                                                 if ($record) {
@@ -296,6 +304,8 @@ class PropertyResource extends Resource
                                             ->directory('documents/kadaster')
                                             ->acceptedFileTypes(['application/pdf'])
                                             ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable()
                                             ->dehydrated(false)
                                             ->afterStateHydrated(function ($component, $record) {
                                                 if ($record) {
@@ -312,6 +322,8 @@ class PropertyResource extends Resource
                                             ->directory('documents/gemeente-vergunning')
                                             ->acceptedFileTypes(['application/pdf'])
                                             ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable()
                                             ->dehydrated(false)
                                             ->afterStateHydrated(function ($component, $record) {
                                                 if ($record) {
@@ -328,6 +340,8 @@ class PropertyResource extends Resource
                                             ->directory('documents/plattegrond')
                                             ->acceptedFileTypes(['application/pdf', 'image/jpeg', 'image/png'])
                                             ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable()
                                             ->dehydrated(false)
                                             ->afterStateHydrated(function ($component, $record) {
                                                 if ($record) {
@@ -344,6 +358,8 @@ class PropertyResource extends Resource
                                             ->directory('documents/energie-index')
                                             ->acceptedFileTypes(['application/pdf'])
                                             ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable()
                                             ->dehydrated(false)
                                             ->afterStateHydrated(function ($component, $record) {
                                                 if ($record) {
@@ -360,6 +376,8 @@ class PropertyResource extends Resource
                                             ->directory('documents/taxatierapport')
                                             ->acceptedFileTypes(['application/pdf'])
                                             ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable()
                                             ->dehydrated(false)
                                             ->afterStateHydrated(function ($component, $record) {
                                                 if ($record) {
@@ -376,6 +394,8 @@ class PropertyResource extends Resource
                                             ->directory('documents/hypotheekakte')
                                             ->acceptedFileTypes(['application/pdf'])
                                             ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable()
                                             ->dehydrated(false)
                                             ->afterStateHydrated(function ($component, $record) {
                                                 if ($record) {
@@ -392,6 +412,8 @@ class PropertyResource extends Resource
                                             ->directory('documents/koopovereenkomst')
                                             ->acceptedFileTypes(['application/pdf'])
                                             ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable()
                                             ->dehydrated(false)
                                             ->afterStateHydrated(function ($component, $record) {
                                                 if ($record) {
@@ -413,7 +435,9 @@ class PropertyResource extends Resource
                                             ->label('WOZ Document')
                                             ->directory('woz-records')
                                             ->acceptedFileTypes(['application/pdf'])
-                                            ->maxSize(10240),
+                                            ->maxSize(10240)
+                                            ->downloadable()
+                                            ->openable(),
                                         Grid::make(2)
                                             ->components([
                                                 DatePicker::make('report_date')
@@ -441,6 +465,8 @@ class PropertyResource extends Resource
                                     ->image()
                                     ->acceptedFileTypes(['image/jpeg', 'image/png'])
                                     ->maxSize(10240)
+                                    ->downloadable()
+                                    ->openable()
                                     ->dehydrated(false)
                                     ->afterStateHydrated(function ($component, $record) {
                                         if ($record) {
